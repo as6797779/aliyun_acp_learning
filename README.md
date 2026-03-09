@@ -245,7 +245,7 @@
 wget https://developer-labfileapp.oss-cn-hangzhou.aliyuncs.com/ACP/aliyun_llm_acp_install.sh
 /bin/bash aliyun_llm_acp_install.sh
 ```
-详情可参考[《1_0_计算环境准备》](./大模型ACP认证教程/p1_课程准备/1_0_计算环境准备.ipynb)
+详情可参考[《1_0_计算环境准备》](acp/p1_课程准备/1_0_计算环境准备.ipynb)
 
 顺利执行上述命令后，你可以使用你的百炼API-KEY，开始你的学习。
 

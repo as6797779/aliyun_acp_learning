@@ -35,7 +35,7 @@ answer_correctness.correctness_prompt.examples = AnswerCorrectness.correctness_p
 
 # Define the large model and embedding model
 llm = CustomLLM()
-embedding = DashScopeEmbeddings(model="text-embedding-v3")
+embedding = DashScopeEmbeddings(model="qwen3-vl-embedding")
 
 def ragas_evaluate(question:list[str],answer:list[str],contexts:list[list[str]],ground_truth:list[str]):
     data_samples = {
